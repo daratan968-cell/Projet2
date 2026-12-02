@@ -22,5 +22,9 @@ class Settings(BaseSettings):
     database_url: str = "postgresql+psycopg://quizai:change-me-local-only@localhost:5432/quizai_db"
     secret_key: str = "default_fallback_secret_key"
     demo_user_email: str = "teacher@demo.kz"
+    llm_provider: str = "ollama"  # "ollama" | "fake"
+    llm_base_url: str = "http://127.0.0.1:11434"
+    llm_model: str = "qwen2.5:3b"
+    llm_timeout_seconds: int = 60
 
 settings = Settings()
